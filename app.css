@@ -1,0 +1,13 @@
+[data-kit="irpf"] {
+  --k: #047857;
+  --k2: #B45309;
+  --ks: color-mix(in srgb, var(--k) 10%, transparent);
+}
+.fig-wrap { margin-top: 14px; }
+.fig-wrap svg { width: 100%; height: auto; display: block; }
+.split-note {
+  margin-top: 10px;
+  font-size: 0.875rem;
+  color: var(--ct-fg-muted, #525866);
+  line-height: 1.5;
+}

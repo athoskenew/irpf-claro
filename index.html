@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="irpf">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Imposto de Renda (IRRF Mensal, Alíquota Efetiva e Anual) | IRPF Claro</title>
+  <meta name="description" content="Calcule o Imposto de Renda (IRRF) mensal comparando deduções legais vs. desconto simplificado, descubra sua alíquota efetiva real e simule a declaração anual.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ferramentasonline.site/irpf/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/irpf/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/irpf/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/irpf/visual.js?v=2.0.0" defer></script>
+  <script src="/irpf/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "IRPF Claro",
+    "url": "https://ferramentasonline.site/irpf/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de Imposto de Renda Pessoa Física (IRRF mensal e declaração anual), comparando deduções legais vs. desconto simplificado e alíquota efetiva real.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/irpf/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 18v-5m4.5 5V9m5 9v-4m4.5 4V6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><span>IRPF Claro</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="https://ferramentasonline.site/">Todas as ferramentas</a>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <section class="intro">
+    <h1>IRPF Claro</h1>
+    <p class="lead">Calcule o Imposto de Renda mensal (deduções legais vs. desconto simplificado), alíquota efetiva real e declaração anual.</p>
+  </section>
+
+  <section class="bench" aria-label="Calculadora de Imposto de Renda">
+    <div class="bench-mode">
+      <ct-segmented id="modo-seg" label="Modo de simulação" value="mensal">
+        <option value="mensal">IRRF mensal</option>
+        <option value="anual">Anual (Completa vs. Simpl.)</option>
+      </ct-segmented>
+    </div>
+
+    <div class="bench-grid">
+      <div class="bench-in">
+        <div id="panel-mensal" class="fields">
+          <ct-field id="m-renda" label="Rendimento tributável mensal (R$)" value="6500" inputmode="decimal"></ct-field>
+          <ct-field id="m-inss" label="INSS / Previdência oficial (R$)" value="720" inputmode="decimal"></ct-field>
+          <div class="row2">
+            <ct-field id="m-deps" label="Dependentes" value="1" inputmode="numeric"></ct-field>
+            <ct-field id="m-pensao" label="Pensão judicial (R$)" value="0" inputmode="decimal"></ct-field>
+          </div>
+        </div>
+
+        <div id="panel-anual" class="fields" hidden>
+          <ct-field id="a-renda" label="Renda tributável anual (R$)" value="78000" inputmode="decimal"></ct-field>
+          <ct-field id="a-ded" label="Deduções legais anuais (INSS, saúde, dep.)" value="14500" inputmode="decimal"></ct-field>
+          <ct-field id="a-retido" label="IR já retido na fonte no ano (R$)" value="6200" inputmode="decimal"></ct-field>
+        </div>
+
+        <div class="actions no-print">
+          <ct-button id="btn-copiar" variant="primary">Copiar resumo</ct-button>
+          <ct-button id="btn-limpar" variant="soft">Restaurar exemplo</ct-button>
+        </div>
+      </div>
+
+      <div class="bench-out" aria-live="polite">
+        <div class="hero-card">
+          <span class="kicker" id="res-kicker">IRRF mensal devido (melhor opção)</span>
+          <strong class="hero-val" id="res-hero">R$ 628,60</strong>
+          <p class="hero-sub" id="res-sub"></p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><span class="mk" id="m1-k">Alíquota efetiva real</span><strong class="mv" id="m1-v">9,67%</strong><span class="ms" id="m1-s"></span></div>
+          <div class="metric"><span class="mk" id="m2-k">Base de cálculo aplicada</span><strong class="mv" id="m2-v">R$ 5.590,41</strong><span class="ms" id="m2-s"></span></div>
+          <div class="metric"><span class="mk" id="m3-k">IRRF pela outra opção</span><strong class="mv" id="m3-v">R$ 711,93</strong><span class="ms" id="m3-s"></span></div>
+          <div class="metric"><span class="mk" id="m4-k">Estimativa anual (12 meses)</span><strong class="mv" id="m4-v">R$ 7.543,20</strong><span class="ms" id="m4-s"></span></div>
+        </div>
+
+        <div class="fig-wrap">
+          <svg id="fig" role="img" aria-label="Gráfico comparativo de Imposto de Renda"></svg>
+        </div>
+        <p class="split-note" id="res-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guias" class="guides">
+    <h2>Guias práticos de Imposto de Renda</h2>
+    <ul class="glist">
+      <li><a href="/irpf/tabela-imposto-de-renda-aliquotas-e-parcela-a-deduzir/"><strong>Tabela do Imposto de Renda: alíquotas e parcela a deduzir</strong><span>Todas as faixas progressivas, dedução por dependente e isenção efetiva com desconto simplificado.</span></a></li>
+      <li><a href="/irpf/aliquota-efetiva-irpf-por-que-voce-nao-paga-27-5-sobre-tudo/"><strong>Alíquota efetiva do IRPF: por que você não paga 27,5% sobre tudo</strong><span>Entenda o cálculo por faixas e veja quanto realmente sai do seu salário em cada renda.</span></a></li>
+      <li><a href="/irpf/desconto-simplificado-ou-deducoes-legais-qual-compensa-mais/"><strong>Desconto simplificado mensal (R$ 607,20) ou deduções legais?</strong><span>Quando o desconto automático de 25% reduz o IRRF na fonte e quando INSS + dependentes vencem.</span></a></li>
+      <li><a href="/irpf/declaracao-completa-ou-simplificada-irpf-como-escolher/"><strong>Declaração Completa ou Simplificada no IRPF: como escolher</strong><span>Regra do teto de R$ 16.754,34 e como simular restituição ou imposto a pagar antes de enviar.</span></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <div class="links">
+    <a href="https://ferramentasonline.site/salario/">Salário Claro</a>
+    <a href="https://ferramentasonline.site/renda-fixa/">Renda Fixa Clara</a>
+    <a href="https://ferramentasonline.site/mei/">MEI Claro</a>
+    <a href="https://ferramentasonline.site/hora-extra/">Hora Extra Clara</a>
+    <a href="https://ferramentasonline.site/">Ver todas as ferramentas</a>
+  </div>
+  <div class="fine"><span>IRPF Claro — Simulador informativo client-side. Sem cadastro, sem envio de dados e sem armazenamento local.</span></div>
+</div></footer>
+</body>
+</html>
