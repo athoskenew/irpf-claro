@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Imposto de Renda (IRRF Mensal, Alíquota Efetiva e Anual) | IRPF Claro</title>
-  <meta name="description" content="Calcule o Imposto de Renda (IRRF) mensal comparando deduções legais vs. desconto simplificado, descubra sua alíquota efetiva real e simule a declaração anual.">
+  <title>Calculadora de IRPF: IRRF mensal e imposto anual</title>
+  <meta name="description" content="Compare deduções legais e simplificado, simule o IRRF e estime alíquota efetiva ou saldo anual. Confira regras do exercício na Receita Federal.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://ferramentasonline.site/irpf/"
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Kit Claro">
-  <meta property="og:title" content="Calculadora de Imposto de Renda (IRRF Mensal, Alíquota Efetiva e Anual) | IRPF Claro">
-  <meta property="og:description" content="Calcule o Imposto de Renda (IRRF) mensal comparando deduções legais vs. desconto simplificado, descubra sua alíquota efetiva real e simule a declaração anual.">
+  <meta property="og:title" content="Calculadora de IRPF: IRRF mensal e imposto anual">
+  <meta property="og:description" content="Compare deduções legais e simplificado, simule o IRRF e estime alíquota efetiva ou saldo anual. Confira regras do exercício na Receita Federal.">
   <meta property="og:url" content="https://ferramentasonline.site/irpf/">  <meta name="twitter:title" content="Calculadora de Imposto de Renda (IRRF Mensal, Alíquota Efetiva e Anual) | IRPF Claro">
   <meta name="twitter:description" content="Calcule o Imposto de Renda (IRRF) mensal comparando deduções legais vs. desconto simplificado, descubra sua alíquota efetiva real e simule a declaração anual.">>
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -21,7 +21,7 @@
   <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/irpf/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/irpf/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/irpf/visual.js?v=2.0.0" defer></script>
@@ -46,6 +46,38 @@
   <meta property="og:image:alt" content="Calculadora de Imposto de Renda (IRRF Mensal, Alíquota Efetiva e Anual) — ferramenta online gratuita em ferramentasonline.site/irpf/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/irpf/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "A alíquota de 27,5% é cobrada sobre toda a renda?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O IR usa faixas progressivas: a alíquota nominal mais alta não incide sobre toda a renda. A alíquota efetiva é a proporção do imposto estimado em relação à renda considerada; a ferramenta exibe ambas para comparação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como comparar declaração completa e simplificada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo anual, a simulação compara as deduções legais totais informadas com o desconto simplificado previsto para o exercício, respeitando o limite daquele ano. Só inclua deduções permitidas e comprováveis; a ferramenta não analisa documentos nem substitui o preenchimento da declaração oficial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O saldo calculado é a restituição ou o imposto definitivo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não necessariamente. É uma estimativa com os totais de renda tributável, deduções e imposto retido informados. A apuração real depende de todos os rendimentos, deduções, retenções e regras do exercício declarados à Receita Federal; a ferramenta não transmite nem entrega a declaração."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -124,6 +156,14 @@
       <li><a href="/irpf/desconto-simplificado-ou-deducoes-legais-qual-compensa-mais/"><strong>Desconto simplificado mensal (R$ 607,20) ou deduções legais?</strong><span>Quando o desconto automático de 25% reduz o IRRF na fonte e quando INSS + dependentes vencem.</span></a></li>
       <li><a href="/irpf/declaracao-completa-ou-simplificada-irpf-como-escolher/"><strong>Declaração Completa ou Simplificada no IRPF: como escolher</strong><span>Regra do teto de R$ 16.754,34 e como simular restituição ou imposto a pagar antes de enviar.</span></a></li>
     </ul>
+  </section>
+  <section class="sec kc-faq-sec no-print" id="faq" aria-labelledby="faq-t">
+    <h2 id="faq-t">Perguntas frequentes</h2>
+    <div class="kc-faq">
+      <details><summary>A alíquota de 27,5% é cobrada sobre toda a renda?</summary><p>Não. O IR usa faixas progressivas: a alíquota nominal mais alta não incide sobre toda a renda. A alíquota efetiva é a proporção do imposto estimado em relação à renda considerada; a ferramenta exibe ambas para comparação.</p></details>
+      <details><summary>Como comparar declaração completa e simplificada?</summary><p>No modo anual, a simulação compara as deduções legais totais informadas com o desconto simplificado previsto para o exercício, respeitando o limite daquele ano. Só inclua deduções permitidas e comprováveis; a ferramenta não analisa documentos nem substitui o preenchimento da declaração oficial.</p></details>
+      <details><summary>O saldo calculado é a restituição ou o imposto definitivo?</summary><p>Não necessariamente. É uma estimativa com os totais de renda tributável, deduções e imposto retido informados. A apuração real depende de todos os rendimentos, deduções, retenções e regras do exercício declarados à Receita Federal; a ferramenta não transmite nem entrega a declaração.</p></details>
+    </div>
   </section>
 </main>
 
